@@ -3,7 +3,7 @@
 ![UN ESCAP Logo](https://raw.githubusercontent.com/wiki/S2S-SEA/workshop2/logos/ESCAP.png)
 
 ![IRI Logo](https://raw.githubusercontent.com/wiki/S2S-SEA/workshop2/logos/IRI.jpg)
-![ECMWF Logo](https://drive.google.com/file/d/1_2g8af2UJXjghNFMfpNCXbqJPtirJN2h/view)
+![ECMWF Logo](https://raw.githubusercontent.com/wiki/S2S-SEA/workshop2/logos/ECMWF.jpg)
 ![RIMES Logo](https://raw.githubusercontent.com/wiki/S2S-SEA/workshop2/logos/RIMES.png)
 
 
