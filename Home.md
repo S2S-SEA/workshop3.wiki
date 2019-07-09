@@ -9,7 +9,7 @@
 # Third Workshop on Subseasonal-to-Seasonal Prediction for Southeast Asia (S2S-SEA III)
 ## Singapore, 22 - 26 July 2019
 ### Workshop Programme 
-Near-final Draft
+[Near-final Draft](https://drive.google.com/open?id=19OuBs12__urUidMoDHDnRegGEhNSvxg8)
 
 ### Announcements
 * [This space for the latest instructions/announcements during the workshop]
