@@ -3,7 +3,9 @@
 ![UN ESCAP Logo](https://raw.githubusercontent.com/wiki/S2S-SEA/workshop2/logos/ESCAP.png)
 
 ![IRI Logo](https://raw.githubusercontent.com/wiki/S2S-SEA/workshop2/logos/IRI.jpg)
+![ECMWF Logo](https://drive.google.com/open?id=1_2g8af2UJXjghNFMfpNCXbqJPtirJN2h)
 ![RIMES Logo](https://raw.githubusercontent.com/wiki/S2S-SEA/workshop2/logos/RIMES.png)
+
 
 
 # Third Workshop on Subseasonal-to-Seasonal Prediction for Southeast Asia (S2S-SEA III)
