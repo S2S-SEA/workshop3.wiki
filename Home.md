@@ -14,7 +14,7 @@
 [Near-final Draft](https://drive.google.com/open?id=19OuBs12__urUidMoDHDnRegGEhNSvxg8)
 
 ### Announcements
-* [This space for the latest instructions/announcements during the workshop]
+* For **full** workshop participants (day 1-5), you are will be required to access data from the IRI Data Library. To do this, you will need an access key from IRI. Please follow these instructions.
 
 ### Background
 The Subseasonal-to-Seasonal (S2S) Prediction Project was jointly set up by the World Meteorological Organization’s (WMO) WWRP /THORPEX -WCRP  in 2013 to promote research in the subseasonal to seasonal timescale focusing on high impact weather events. The Project’s objectives are to improve forecast skill and understanding on the timescale that falls between the 2-week (medium-range) and 3-month (seasonal) periods. Another objective is to promote uptake of the initiative by operational centres and the applications community. These are achieved by tapping on the expertise of the weather and climate research communities to address issues raised by the Global Framework of Climate Services (GFCS) relevant to this timescale (Vitart, et al., 2012).
