@@ -1,1 +1,1 @@
-Send your enquiries to: [Mr. TAN Wee Leng](mailto:TAN_wee_leng@nea.gov.sg), cc: to [Ms. Cherlyn LIM](mailto:cherlyn_LIM@nea.gov.sg).
+For enquiries, please email to: [Mr. TAN Wee Leng](mailto:TAN_wee_leng@nea.gov.sg), cc: to [Ms. Cherlyn LIM](mailto:cherlyn_LIM@nea.gov.sg).
