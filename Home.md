@@ -11,7 +11,7 @@
 # Third Workshop on Subseasonal-to-Seasonal Prediction for Southeast Asia (S2S-SEA III)
 ## Singapore, 22 - 26 July 2019
 ### Workshop Programme 
-[Near-final Programme](https://drive.google.com/open?id=19OuBs12__urUidMoDHDnRegGEhNSvxg8)
+[Final Programme](https://drive.google.com/open?id=1yR5haxm2wyekAVoAxI9nJYZUjAK5LzSF). Will be updated during the workshop.
 
 ### Announcements
 * [10 July] For **full** workshop participants (day 1-5), you will be required to access data from the IRI Data Library. To do this, **you will need an access key** from IRI. Please follow these [instructions](https://drive.google.com/open?id=1DcIyMekF6A39zH8qIU1sQD47dImKcu9s).
