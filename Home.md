@@ -14,7 +14,8 @@
 [Final Programme](https://drive.google.com/open?id=1yR5haxm2wyekAVoAxI9nJYZUjAK5LzSF). Will be updated during the workshop to link to lecture/practical materials.
 
 ### Announcements
-* [10 July] For **full** workshop participants (day 1-5), you will be required to access data from the IRI Data Library. To do this, **you will need an access key** from IRI. Please follow these [instructions](https://drive.google.com/open?id=1DcIyMekF6A39zH8qIU1sQD47dImKcu9s).
+* [20 Jul, Sat] We have updated the [omplete instructions to install](https://drive.google.com/file/d/1m5D1H8sKnkvgRZ_eHMwCZbq5sfe3JwL-/view?usp=sharing) the VM, together with the [**actual** version of the VM](https://drive.google.com/open?id=1GScPsGaD-MdLYypbPoCB2rXK_dZ7Y2v4) to be used during this workshop.
+* [10 Jul, Thu] For **full** workshop participants (day 1-5), you will be required to access data from the IRI Data Library. To do this, **you will need an access key** from IRI. Please follow these [instructions](https://drive.google.com/open?id=1DcIyMekF6A39zH8qIU1sQD47dImKcu9s).
 
 ### Background
 The [Subseasonal-to-Seasonal (S2S) Prediction Project](http://www.s2sprediction.net/) was jointly set up by the World Meteorological Organization’s (WMO) WWRP /THORPEX -WCRP  in 2013 to promote research in the subseasonal to seasonal timescale focusing on high impact weather events. The Project’s objectives are to improve forecast skill and understanding on the timescale that falls between the 2-week (medium-range) and 3-month (seasonal) periods. Another objective is to promote uptake of the initiative by operational centres and the applications community. These are achieved by tapping on the expertise of the weather and climate research communities to address issues raised by the Global Framework of Climate Services (GFCS) relevant to this timescale (Vitart, et al., 2012).
