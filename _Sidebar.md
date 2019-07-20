@@ -1,4 +1,4 @@
 ### Quick Links
-* [Workshop Programme](https://drive.google.com/open?id=19OuBs12__urUidMoDHDnRegGEhNSvxg8)
+* [Workshop Programme](https://drive.google.com/file/d/1yR5haxm2wyekAVoAxI9nJYZUjAK5LzSF/view)
 * [Concept Note](https://drive.google.com/open?id=0B3XJJrxfPbAxbFVRZmVrdENLTVdXSElDSm1RUEx6YmhKMHJF)
 * [Instructions for S2S data access (for days 1-5, full workshop participants)](https://drive.google.com/open?id=1DcIyMekF6A39zH8qIU1sQD47dImKcu9s)
