@@ -11,7 +11,7 @@
 # Third Workshop on Subseasonal-to-Seasonal Prediction for Southeast Asia (S2S-SEA III)
 ## Singapore, 22 - 26 July 2019
 ### Workshop Programme 
-[Final Programme](https://drive.google.com/open?id=1yR5haxm2wyekAVoAxI9nJYZUjAK5LzSF). Will be updated during the workshop to link to lecture/practical materials.
+[Final Programme:](https://drive.google.com/open?id=1yR5haxm2wyekAVoAxI9nJYZUjAK5LzSF). We will update this document from time to time during the workshop to link to lecture/practical materials.
 
 ### Announcements
 * [20 Jul, Sat] We have updated the [instructions](https://drive.google.com/open?id=17eDC3G-xdaTSVVvCOHlYjYmp8ocbg3DO) to install the VM, together with the [**actual** version of the VM (2.3 GB)](https://drive.google.com/open?id=1GScPsGaD-MdLYypbPoCB2rXK_dZ7Y2v4) to be used during this workshop.
